@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FANCY TIMES</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <script defer src="logout.js"></script>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <!-- Left Navigation -->
+        <div class="left-nav">
+          <a href="india.html">INDIA</a>
+          <a href="./customer1.html">CUSTOMER CARE</a>
+        </div>
+
+        <!-- Logo & Longines -->
+        <div class="center-logo">
+          <img src="./uploads/home/logo.jpg" alt="PARA" class="logo" />
+          <br /><br />
+          <span class="logo-text">LONGINESS</span>
+        </div>
+
+        <!-- Right Navigation -->
+        <div class="right-nav">
+          <a href="user.html">USER INFO</a>
+          <button id="logout-btn">LOGOUT</button>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav class="bottom-nav">
+        <ul>
+          <li><a href="master.php">MASTER</a></li>
+          <li><a href="conquest.php">CONQUEST</a></li>
+          <li><a href="spirit.php">SPIRIT</a></li>
+          <li><a href="elegance.php">ELEGANCE</a></li>
+          <li><a href="heritage.php">HERITAGE</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div id="animated-title">
+        <h1>PARA FANCY TIMES</h1>
+      </div>
+      <p>
+        <b>Para Fancy Times</b> is a premier online destination dedicated to
+        showcasing the timeless elegance of Longines watches. Our collection
+        embodies the perfect blend of tradition, innovation, and craftsmanship,
+        offering a refined selection of five iconic Longines models. The
+        <b>Master Collection</b> exudes sophistication with its intricate
+        complications and classic appeal, while the <b>Conquest</b> series is
+        designed for those who seek precision and performance in every moment.
+        The <b>Spirit</b> collection pays homage to pioneering explorers,
+        merging vintage aesthetics with modern technology, whereas the
+        <b>Elegance</b> line captures the essence of grace and understated
+        luxury. For those who appreciate history and heritage, the
+        <b>Heritage</b> collection reinterprets legendary Longines designs,
+        celebrating the brand’s rich legacy. At <b>Para Fancy Times</b>, we
+        bring you more than just watches—we bring you a legacy of excellence,
+        ensuring that every timepiece tells a story of craftsmanship, prestige,
+        and timeless beauty.
+      </p>
+      <div class="showcase">
+        <div class="image-card">
+          <img src="./uploads/home/home_master.webp" alt="Fancy Watch" />
+          <div class="info">
+            <h3>MODEL: MASTER</h3>
+            <p>
+              Description: The Master model is designed for precision and
+              elegance, featuring a sleek design that complements any style.
+            </p>
+            <hr />
+            <ul>
+              <li>Feature 1: Water-resistant up to 100 meters</li>
+              <li>Feature 2: Scratch-resistant sapphire crystal</li>
+            </ul>
+            <hr />
+            <p><a href="./master.php">View More</a></p>
+          </div>
+        </div>
+        <div class="image-card">
+          <img src="./uploads/home/home_conquest.webp" alt="Fancy Watch" />
+          <div class="info">
+            <h3>MODEL: CONQUEST</h3>
+            <p>
+              Description: The Conquest model is built for adventure, featuring
+              a robust design maintaining a stylish appearance.
+            </p>
+            <hr />
+            <ul>
+              <li>Feature 1: Water-resistant up to 200 meters</li>
+              <li>Feature 2: Anti-magnetic properties</li>
+            </ul>
+            <hr />
+            <p><a href="./conquest.php">View More</a></p>
+          </div>
+        </div>
+        <div class="image-card">
+          <img src="./uploads/home/home_spirit.webp" alt="Fancy Watch" />
+          <div class="info">
+            <h3>MODEL: SPIRIT</h3>
+            <p>
+              Description: The Spirit model combines modern aesthetics with
+              functionality, perfect for both casual and formal occasions.
+            </p>
+            <hr />
+            <ul>
+              <li>Feature 1: Lightweight design for comfort</li>
+              <li>Feature 2: Luminescent hands for visibility in low light</li>
+            </ul>
+            <hr />
+            <p><a href="./spirit.php">View More</a></p>
+          </div>
+        </div>
+        <div class="image-card">
+          <img src="./uploads/home/home_elegance.webp" alt="Fancy Watch" />
+          <div class="info">
+            <h3>MODEL: ELEGANCE</h3>
+            <p>
+              Description: The Elegance model is a timeless piece that exudes
+              sophistication, making it the perfect accessory for any outfit and
+              make attractive.
+            </p>
+            <hr />
+            <ul>
+              <li>Feature 1: Classic leather strap for a luxurious feel</li>
+              <li>
+                Feature 2: Minimalist dial design for understated elegance
+              </li>
+            </ul>
+            <hr />
+            <p><a href="./elegance.php">View More</a></p>
+          </div>
+        </div>
+        <div class="image-card">
+          <img src="./uploads/home/home_heritage.webp" alt="Fancy Watch" />
+          <div class="info">
+            <h3>MODEL: HERITAGE</h3>
+            <p>
+              Description: The Heritage model pays tribute to classic
+              watchmaking, featuring vintage-inspired design elements and modern
+              technology.
+            </p>
+            <hr />
+            <ul>
+              <li>Feature 1: Automatic movement for precision</li>
+              <li>Feature 2: Vintage-style crown for easy adjustment</li>
+            </ul>
+            <hr />
+            <p><a href="./heritage.php">View More</a></p>
+          </div>
+        </div>
+      </div>
+
+      <p class="scroll"><a href="master.php">SCROLL TO EXPLORE</a></p>
+    </main>
+    <footer>
+      <p>&copy; 2025 All rights reserved.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </footer>
+    <script src="script1.js"></script>
+  </body>
+</html>
